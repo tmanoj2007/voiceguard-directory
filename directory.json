@@ -1,10 +1,10 @@
 {
-  "version": 54,
-  "issued_at": "2026-11-28T12:50:22Z",
+  "version": 55,
+  "issued_at": "2026-12-01T15:09:15Z",
   "servers": [
     "https://manoj.tailb0abb4.ts.net:8443",
-    "https://sunset-urgent-quarter-territories.trycloudflare.com"
+    "https://assigned-scored-ide-carroll.trycloudflare.com"
   ],
   "notice": "",
-  "signature": "aKMkhXU31A0L1TwnCXeVPIFu5IraBGpoMEbLWXK9RSmGA07kFojrLwo9I0/raDRWLR6/TlvmAPA2Crae+YnFAg=="
+  "signature": "4W5vag2SxS7V0cee71zh2lgtNQIaIecpHTBSQmV3yqcS6UPB4reH9CoB+XYKQMGtLPEoOW+vXFzpe03Ij+xuBg=="
 }
