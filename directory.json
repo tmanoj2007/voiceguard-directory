@@ -1,10 +1,10 @@
 {
-  "version": 58,
-  "issued_at": "2026-12-02T10:09:25Z",
+  "version": 59,
+  "issued_at": "2026-12-04T11:11:32Z",
   "servers": [
     "https://manoj.tailb0abb4.ts.net:8443",
-    "https://worldcat-ghz-basics-act.trycloudflare.com"
+    "https://sql-breed-taxi-inexpensive.trycloudflare.com"
   ],
   "notice": "",
-  "signature": "2Ul4R55KPWYu8jNozThxPm0XIw+ezRYZ7AuQoeD6P/DH46SN8deJIS9BJUp744woQiFG1EgJiRA6BfGAnqCWBQ=="
+  "signature": "tc9qex37nN1wBbT+zWcIiFonaTIY4DxXnl0JpvWjwBVsYem9O1c7q1ojpU+NRKJTv4ig5ks9YPJUglE3P1TQBA=="
 }
