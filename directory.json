@@ -1,10 +1,10 @@
 {
-  "version": 70,
-  "issued_at": "2026-12-18T16:08:56Z",
+  "version": 71,
+  "issued_at": "2026-12-19T16:54:00Z",
   "servers": [
     "https://manoj.tailb0abb4.ts.net:8443",
-    "https://every-concert-kernel-usr.trycloudflare.com"
+    "https://wagon-pulling-surface-currency.trycloudflare.com"
   ],
   "notice": "",
-  "signature": "KubIJSxXQ4W0+zgTFXe4ZufWx9IljufMVVCz/eykbkE7J5ksQkuW13c2N+5lAdEabgmDZSTXyI/s02I9698hAQ=="
+  "signature": "LWK2cT+hgiSSaZ9fqVoyr5JFXq4R0RZBe4ra9fwB3uXZ1MXoahsAdD1JqzCHE7+va8mRXGjV6alGY1P5PY42AQ=="
 }
