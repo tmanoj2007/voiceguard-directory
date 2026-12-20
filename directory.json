@@ -1,10 +1,10 @@
 {
-  "version": 73,
-  "issued_at": "2026-12-20T05:43:03Z",
+  "version": 74,
+  "issued_at": "2026-12-20T07:00:11Z",
   "servers": [
     "https://manoj.tailb0abb4.ts.net:8443",
-    "https://departmental-attach-focused-physical.trycloudflare.com"
+    "https://annex-quad-infinite-mighty.trycloudflare.com"
   ],
   "notice": "",
-  "signature": "NWMjvlFO6H7BzbeA/fRgI68WIK1MeOoBMvj9AO8shkULy2jXAXsbr8y9379XCMoFgzY7IXlt5EkTJgONumjUBA=="
+  "signature": "C/R6C2uwmcVEZMfTBvgTJVyy86QwYgvpp1zakqG6VOENGQiXWWZBLgN1poGfe8okQl0IPkBY7U63GfruAvTgBg=="
 }
