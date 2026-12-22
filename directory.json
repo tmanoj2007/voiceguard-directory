@@ -1,10 +1,10 @@
 {
-  "version": 75,
-  "issued_at": "2026-12-20T15:11:08Z",
+  "version": 76,
+  "issued_at": "2026-12-22T14:39:52Z",
   "servers": [
     "https://manoj.tailb0abb4.ts.net:8443",
-    "https://variance-heater-pontiac-graphs.trycloudflare.com"
+    "https://lights-maker-licenses-titanium.trycloudflare.com"
   ],
   "notice": "",
-  "signature": "jLUi1GAuVeKcifqATknhPrKi7T+ZYEfzjCnApYzwl0Ahhom2i1QUhxh6sBlRkmd9Qm+mKM/KoH82ffL62RyqDw=="
+  "signature": "EHsXWgMuG7k/jgjetg5Dm9mXusxmHt7OFkUysfrPVWqJK6EVck8gpo7/o+q11zrz46ms+E6Alb7y2KcbC+twCA=="
 }
