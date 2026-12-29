@@ -1,10 +1,10 @@
 {
-  "version": 88,
-  "issued_at": "2026-12-29T10:01:14Z",
+  "version": 89,
+  "issued_at": "2026-12-29T14:48:42Z",
   "servers": [
     "https://manoj.tailb0abb4.ts.net:8443",
-    "https://intellectual-mobility-gateway-derby.trycloudflare.com"
+    "https://annual-dragon-subscribe-dash.trycloudflare.com"
   ],
   "notice": "",
-  "signature": "1pym6JyCEpeLDlZEBv0NFB+1wxDUr6HFmPofE4WGPk0akNWqBbRkaihfvTH176vIq6lBsBkzVh+c0gb8j0yxCA=="
+  "signature": "4sS6EmWfe8es+owktLDxbSsNl3CE9eoPRY2WEqbrMyUGPVNHLrCtp139nf9Ud5bjLpagziIWAcZLpplxmjp2BQ=="
 }
