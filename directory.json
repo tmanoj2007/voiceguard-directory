@@ -1,10 +1,10 @@
 {
-  "version": 94,
-  "issued_at": "2026-12-31T15:40:34Z",
+  "version": 95,
+  "issued_at": "2026-12-31T17:41:15Z",
   "servers": [
     "https://manoj.tailb0abb4.ts.net:8443",
-    "https://mechanics-moscow-mega-malpractice.trycloudflare.com"
+    "https://somewhere-here-myrtle-success.trycloudflare.com"
   ],
   "notice": "",
-  "signature": "Vqo1NWF4Pe3hmhaqhJi2HnCeUKmv4UcQ0a5kyLtNPCu1sJ3ZNLJqj+QIItR/1Ag380zPnzHCNha1Jk77D4TjAA=="
+  "signature": "qIWqOevA/y5NzW4mANgecq2dLy4wMSRf+Wj5+WFW+ReEHoxsDQU7nGBiE5EyGSfUqbY3zmpCEWX8Xsh6aZoPDA=="
 }
