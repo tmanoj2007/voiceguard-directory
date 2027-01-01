@@ -1,10 +1,10 @@
 {
-  "version": 95,
-  "issued_at": "2026-12-31T17:41:15Z",
+  "version": 96,
+  "issued_at": "2027-01-01T01:01:22Z",
   "servers": [
     "https://manoj.tailb0abb4.ts.net:8443",
-    "https://somewhere-here-myrtle-success.trycloudflare.com"
+    "https://commander-naturally-figured-veterinary.trycloudflare.com"
   ],
   "notice": "",
-  "signature": "qIWqOevA/y5NzW4mANgecq2dLy4wMSRf+Wj5+WFW+ReEHoxsDQU7nGBiE5EyGSfUqbY3zmpCEWX8Xsh6aZoPDA=="
+  "signature": "7oFfIOz48Eb0dGOo0aBV/T7gLZOChgxvea2eRYcbsdfuZMIiN72y9z9gGmxAuGl1y/hcDtUs/vhGC1aa3ZBbAQ=="
 }
